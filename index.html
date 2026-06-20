@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Praveen Baloda - Computer Science & Engineering Undergraduate at IIT Kanpur. Competitive programmer, full-stack developer, and systems builder.">
+    <title>Praveen Baloda | Computer Science @ IIT Kanpur</title>
+    
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Inter (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Custom Cursor Follower -->
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo serif">Praveen Baloda</a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#work" class="nav-link link-underline">Selected Work</a>
+                <a href="#expertise" class="nav-link link-underline">Capabilities</a>
+                <a href="#about" class="nav-link link-underline">About</a>
+                <a href="#contact" class="nav-link link-underline">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="https://www.overleaf.com/read/bymthkjyctjs#b1488a" target="_blank" rel="noopener noreferrer" class="btn-cta">Resume</a>
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu" id="mobileNavToggle">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <h1 class="hero-title reveal-text">
+                    Building <span class="italic serif">high-performance</span> systems & intelligent <span class="serif">algorithms</span>.
+                </h1>
+                <p class="hero-subtitle reveal-delay">
+                    I am a Computer Science & Engineering Undergraduate at the <span class="semibold">Indian Institute of Technology Kanpur (IITK)</span>. Specialized in systems development, competitive programming, and machine learning models.
+                </p>
+                <div class="hero-ctas reveal-delay">
+                    <a href="#work" class="btn-primary">Explore Work</a>
+                    <a href="#contact" class="btn-secondary">Let's Connect</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Ticker Marquee -->
+        <section class="marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span>Competitive Programming</span> <span class="dot">•</span>
+                    <span>Systems & Algorithms</span> <span class="dot">•</span>
+                    <span>Full-Stack Development</span> <span class="dot">•</span>
+                    <span>React & TypeScript</span> <span class="dot">•</span>
+                    <span>Verilog & MIPS</span> <span class="dot">•</span>
+                    <span>IIT Kanpur</span> <span class="dot">•</span>
+                    <span>Competitive Programming</span> <span class="dot">•</span>
+                    <span>Systems & Algorithms</span> <span class="dot">•</span>
+                    <span>Full-Stack Development</span> <span class="dot">•</span>
+                    <span>React & TypeScript</span> <span class="dot">•</span>
+                    <span>Verilog & MIPS</span> <span class="dot">•</span>
+                    <span>IIT Kanpur</span> <span class="dot">•</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Developer Philosophy -->
+        <section class="philosophy reveal">
+            <div class="philosophy-container">
+                <div class="philosophy-header">
+                    <h2 class="serif section-title">Combining theory with execution.</h2>
+                    <p class="section-tag">Philosophy</p>
+                </div>
+                <div class="philosophy-grid">
+                    <div class="philosophy-column">
+                        <h3 class="serif column-heading">Algorithmic Efficiency</h3>
+                        <p class="column-text">
+                            I focus on writing mathematically sound, resource-efficient architectures. From coding C++ indexing buffers that prevent out-of-memory errors on massive log parses, to designing lazy-propagated segment trees with strict poly-logarithmic limits, I code with performance constraints in mind.
+                        </p>
+                    </div>
+                    <div class="philosophy-column">
+                        <h3 class="serif column-heading">Robust Systems Engineering</h3>
+                        <p class="column-text">
+                            A great algorithm requires a clean system structure. I design multi-role React/Node applications with structured databases using Prisma ORM, and build physical multi-cycle MIPS processors down to Verilog datapaths mapped and validated on FPGA boards.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Work (Dark Burgundy Section) -->
+        <section id="work" class="work">
+            <div class="work-container">
+                <div class="work-header reveal">
+                    <p class="section-tag dark">Projects Portfolio</p>
+                    <h2 class="serif section-title dark">Selected Engineering & Systems</h2>
+                </div>
+                
+                <!-- Asymmetrical Portfolio Grid -->
+                <div class="project-grid">
+                    
+                    <!-- Project 1: IITKart -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/IITKart.git', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/iitkart_dashboard.png" alt="IITKart Delivery Dashboard" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">01</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">
+                                    <img src="assets/iitkart_logo.png" alt="IITKart Logo" class="project-logo-badge">
+                                    IITKart Web Platform
+                                </h3>
+                                <p class="project-description">
+                                    Developed a multi-role web application linking customers, vendors, and riders. Implemented role-based access control (RBAC), secure JWT endpoints, and Nodemailer OTP. Configured database schema with Prisma ORM and engineered real-time updates to resolve data latency.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">Full-Stack • CS253 Project</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: Mini-MIPS Processor -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/Mini-MIPS-Processor', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/mips_cpu.png" alt="Mini-MIPS CPU Blueprint" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">02</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">3-Cycle MIPS Processor</h3>
+                                <p class="project-description">
+                                    Engineered a multi-cycle 32-bit CPU in Verilog supporting R, I, and J-type instruction sets. Designed custom I/O handshaking for input device synchronization and validated the compiled CPU directly on a PYNQ-Z2 FPGA board.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">Verilog • CS220 Lab Project</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Memory-Efficient Versioned File Indexer -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/Memory-Efficient-Versioned-File-Indexer.git', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/indexer.png" alt="Buffered Indexer Visualization" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">03</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">Buffered Word-Level Indexer</h3>
+                                <p class="project-description">
+                                    Developed a modular database engine in C++ executing top-K frequency queries and multi-version comparisons. Implemented fixed-size buffer readers to parse massive records incrementally without crashing system memory.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">C++ • OOP • CS253 Project</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Poly-Logarithmic Data Structure -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/Poly-Logarithmic-Data-Structure-Design.git', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/segment_tree.png" alt="Segment Tree Algorithm" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">04</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">Augmented Segment Tree</h3>
+                                <p class="project-description">
+                                    Coded a segment tree indexing database in C++ with dynamic lazy-propagation. Achieves O(log N) computation complexity for cyclic shifts, multi-value range additions, and range minimum queries under tight constraint guidelines.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">C++ • Algorithms Course Project</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: ML Minor Projects -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/CS771_minor_projects.git', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/ml_suite.png" alt="Machine Learning Classification" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">05</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">CS771 Machine Learning Suite</h3>
+                                <p class="project-description">
+                                    Tuned high-dimensional LinearSVCs using binary search pipelines to achieve 100% accuracy on complex MNIST classifiers. Derived Gaussian maps and optimized EM parameter estimations for AQI tracking databases.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">Python • ML Minor Project</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Docu-Mind -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/Docu-Mind', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/docu_mind.png" alt="Docu-Mind Query Pipeline" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">06</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">Docu-Mind Query System</h3>
+                                <p class="project-description">
+                                    Developed a server-side document indexer in TypeScript to read directory contents, parse version increments, and support full-text search lookups. Implemented high-efficiency query APIs with Express.js.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">TypeScript • Express • Node</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: AniMatrix -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/AniMatrix', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/animatrix.png" alt="AniMatrix Math Animation Pipeline" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">07</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">AniMatrix Manim Pipeline</h3>
+                                <p class="project-description">
+                                    Built an automated visual pipeline powered by Gemini 2.5 Flash to compile mathematical Manim code. Engineered a loop validating output logs, feeding errors back to the model, and automatically correcting syntax constraints to guarantee clean compiles.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">Python • GenAI • Automation</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8: SSH intrusion pipeline -->
+                    <div class="project-card reveal" onclick="window.open('https://github.com/PraveenBaloda/-SSH-Log-Analysis-Intrusion-Detection-Pipeline', '_blank')">
+                        <div class="project-media">
+                            <img src="assets/ssh_pipeline.png" alt="SSH Intrusion Pipeline" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">08</span>
+                            <div class="project-details">
+                                <h3 class="serif project-title">SSH Intrusion Detection</h3>
+                                <p class="project-description">
+                                    Developed a Shell script log parser processing authentication logs on Linux servers. Increments failed logs, correlates geolocation entries, and flags IP alert flags to lock down brute force attempts.
+                                </p>
+                                <div class="project-meta-row">
+                                    <span class="project-tags">Shell • Systems • Security</span>
+                                    <span class="project-arrow">&nearr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights Slider / Impact Section -->
+        <section class="highlights">
+            <div class="highlights-container">
+                <div class="slider-header reveal">
+                    <p class="section-tag">Achievements</p>
+                    <h2 class="serif section-title">Milestones & Accolades</h2>
+                </div>
+                
+                <div class="slider-wrapper reveal">
+                    <div class="slides-container" id="slidesContainer">
+                        
+                        <!-- Slide 1 -->
+                        <div class="slide active">
+                            <blockquote class="slide-quote serif">
+                                "Achieved a highest competitive programming rating of 1431 on Codeforces (profile: praveenB_19), reflecting structured logical troubleshooting and strong data structure design."
+                            </blockquote>
+                            <cite class="slide-author">— Competitive Programming, Codeforces</cite>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="slide">
+                            <blockquote class="slide-quote serif">
+                                "Mentored first-year engineering students as a Student Guide in the Institute Counselling Service (ICS), facilitating onboarding and course allotments at IIT Kanpur."
+                            </blockquote>
+                            <cite class="slide-author">— Leadership & Mentoring, IIT Kanpur</cite>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="slide">
+                            <blockquote class="slide-quote serif">
+                                "Coordinated nationwide logistics, travel, and hostel accommodations for 3000+ national festival participants as Hospitality & Transport Secretary for Antaragni."
+                            </blockquote>
+                            <cite class="slide-author">— Operations Management, Antaragni</cite>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- Slider Navigation -->
+                    <div class="slider-nav">
+                        <button class="slider-arrow prev" id="slidePrev" aria-label="Previous Slide">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                        </button>
+                        <div class="slider-dots" id="sliderDots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="slider-arrow next" id="slideNext" aria-label="Next Slide">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities & Core Expertise (Accordions) -->
+        <section id="expertise" class="expertise reveal">
+            <div class="expertise-container">
+                <div class="expertise-left">
+                    <p class="section-tag">Core Competencies</p>
+                    <h2 class="serif section-title">Capabilities & Coursework</h2>
+                    <p class="expertise-intro">
+                        My training spans fundamental computer systems, hardware layout design, database development, and machine learning models.
+                    </p>
+                </div>
+                
+                <div class="expertise-right">
+                    
+                    <!-- Accordion 1 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="serif accordion-title">Systems & Algorithms</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <p>
+                                    Trained in memory-mapped computing logic, CPU datapath construction, and low-complexity data representation algorithms.
+                                </p>
+                                <ul class="skills-list">
+                                    <li>Data Structures & Algorithms</li>
+                                    <li>MIPS Assembly</li>
+                                    <li>Verilog / FPGA Mapping</li>
+                                    <li>C / C++ OOP</li>
+                                    <li>Logic for Computer Science</li>
+                                    <li>Segment Trees / Lazy Propagation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion 2 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="serif accordion-title">Full-Stack Development</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <p>
+                                    Engineering functional web databases, secure middleware routers, and modular responsive client interfaces.
+                                </p>
+                                <ul class="skills-list">
+                                    <li>React.js</li>
+                                    <li>Node.js</li>
+                                    <li>Express.js</li>
+                                    <li>JavaScript / TypeScript</li>
+                                    <li>PostgreSQL</li>
+                                    <li>Tailwind CSS</li>
+                                    <li>Prisma ORM</li>
+                                    <li>Git & Unix Shell</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion 3 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="serif accordion-title">Machine Learning & Analysis</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <p>
+                                    Knowledgeable in statistical learning algorithms, parameter optimizer loops, and data representation pipelines.
+                                </p>
+                                <ul class="skills-list">
+                                    <li>LinearSVC</li>
+                                    <li>EM Optimizers</li>
+                                    <li>Gaussian MAP Classifier</li>
+                                    <li>Pandas / NumPy</li>
+                                    <li>Matplotlib</li>
+                                    <li>TensorFlow / Keras</li>
+                                    <li>Big Data Visual Analytics</li>
+                                    <li>Probability & Linear Algebra</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about reveal">
+            <div class="about-container">
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <svg class="about-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="250" cy="250" r="230" fill="#3A1313" />
+                            <path d="M 250,20 C 377,20 480,123 480,250 C 480,377 377,480 250,480 Z" fill="#F06F4E" opacity="0.8" />
+                            <text x="250" y="240" fill="#F4F1EA" font-family="Cormorant Garamond" font-size="64" font-weight="bold" text-anchor="middle">PB</text>
+                            <text x="250" y="280" fill="#F4F1EA" font-family="Inter" font-size="14" letter-spacing="4" text-anchor="middle">IIT KANPUR</text>
+                            <path d="M 320,380 Q 400,420 370,450" stroke="#F4F1EA" stroke-width="1.5" fill="none" />
+                            <path d="M 370,450 L 366,442 M 370,450 L 378,446" stroke="#F4F1EA" stroke-width="1.5" />
+                            <text x="320" y="475" fill="#F4F1EA" font-family="Cormorant Garamond" font-size="16" font-style="italic">Computer Science</text>
+                        </svg>
+                    </div>
+                    
+                    <div class="about-text">
+                        <p class="section-tag">About Me</p>
+                        <h2 class="serif section-title">Praveen Baloda</h2>
+                        <div class="about-story">
+                            <p>
+                                I am an undergraduate pursuing a B.Tech in <strong>Computer Science & Engineering</strong> at the <strong>Indian Institute of Technology Kanpur (IIT Kanpur)</strong>, maintaining an 8.0 CPI. I have a deep fascination with system design, software abstractions, and numerical learning algorithms.
+                            </p>
+                            <p>
+                                During my studies at IIT Kanpur, I have completed comprehensive coursework in Data Structures & Algorithms, Computer Organization, Software Development & Operations, and Machine Learning.
+                            </p>
+                            <p>
+                                On campus, I active participate in student support and leadership networks, serving as an ICS Student Guide to help first-year freshers navigate course selections, and working as the Hospitality & Transport Secretary for Antaragni to organize nationwide transport grids.
+                            </p>
+                            <p>
+                                Extracurricularly, I enjoy competitive programming (representing IITK with a Codeforces peak of 1431) and dance choreography, having secured 2nd place in Group Dance & Dance Drama at Galaxy'25 (Pool Aryan).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer & Contact Form (Dark Burgundy) -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                
+                <div class="footer-info reveal">
+                    <h2 class="serif footer-cta-title">Let's discuss<br>systems or code.</h2>
+                    <p class="footer-intro">
+                        Whether you want to discuss full-stack development, logic trees, CPU verilog datapaths, or competitive algorithms, feel free to reach out.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="label">Email</span>
+                            <a href="mailto:praveenas24@iitk.ac.in" class="value link-underline">praveenas24@iitk.ac.in</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="label">Connect</span>
+                            <div class="footer-socials-stacked">
+                                <a href="https://github.com/PraveenBaloda" target="_blank" rel="noopener noreferrer" class="link-underline">GitHub</a>
+                                <a href="https://linkedin.com/in/praveen-baloda-2705aa339/" target="_blank" rel="noopener noreferrer" class="link-underline">LinkedIn</a>
+                                <a href="https://leetcode.com/u/TVLCohXYHO/" target="_blank" rel="noopener noreferrer" class="link-underline">LeetCode</a>
+                                <a href="https://codeforces.com/profile/praveenB_19" target="_blank" rel="noopener noreferrer" class="link-underline">Codeforces</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-form-container reveal">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="formName" class="form-label">Name</label>
+                            <input type="text" id="formName" name="name" class="form-input" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="formEmail" class="form-label">Email</label>
+                            <input type="email" id="formEmail" name="email" class="form-input" required placeholder="Your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="formMessage" class="form-label">Tell me about your project</label>
+                            <textarea id="formMessage" name="message" rows="5" class="form-input" required placeholder="Project details, goals, or just a quick hello..."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+                                Send Message
+                                <span class="btn-arrow">&rarr;</span>
+                            </button>
+                        </div>
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2026 Praveen Baloda. Built with pure code & modern style.
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/PraveenBaloda" target="_blank" rel="noopener noreferrer" class="link-underline">GitHub</a>
+                    <a href="https://linkedin.com/in/praveen-baloda-2705aa339/" target="_blank" rel="noopener noreferrer" class="link-underline">LinkedIn</a>
+                    <a href="https://www.overleaf.com/read/bymthkjyctjs#b1488a" target="_blank" rel="noopener noreferrer" class="link-underline">Resume</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script File -->
+    <script src="js/script.js"></script>
+</body>
+</html>
